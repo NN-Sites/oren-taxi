@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://www.example.com/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/"/>
+</url>
+<url>
+<loc>https://www.example.com/ru/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/"/>
+</url>
+<url>
+<loc>https://www.example.com/airport/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/airport/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/airport/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/airport/"/>
+</url>
+<url>
+<loc>https://www.example.com/ru/airport/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/airport/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/airport/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/airport/"/>
+</url>
+<url>
+<loc>https://www.example.com/accessibility/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/accessibility/"/>
+</url>
+<url>
+<loc>https://www.example.com/ru/accessibility/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/accessibility/"/>
+</url>
+<url>
+<loc>https://www.example.com/privacy/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/privacy/"/>
+</url>
+<url>
+<loc>https://www.example.com/ru/privacy/</loc>
+<lastmod>2026-11-29</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://www.example.com/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.example.com/ru/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/privacy/"/>
+</url>
+</urlset>
