@@ -133,12 +133,13 @@ for (const lang of Object.keys(LANGS)) for (const page of PAGES) {
 }
 
 /* ---------- 404 ---------- */
-const nf = (t, lang) => `<section lang="${lang}" dir="${t.dir}"><h1>${t.pages.notFound.title}</h1><p>${t.pages.notFound.text}</p><a class="btn" href="/${pagePath(lang, 'home')}">${t.pages.back}</a></section>`;
+const base = new URL(`${cfg.domain}/`).pathname;
+const nf = (t, lang) => `<section lang="${lang}" dir="${t.dir}"><h1>${t.pages.notFound.title}</h1><p>${t.pages.notFound.text}</p><a class="btn" href="${base}${pagePath(lang, 'home')}">${t.pages.back}</a></section>`;
 write('404.html', `<!doctype html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>404 | ${cfg.brandLatin}</title><meta name="robots" content="noindex">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">${fonts('ru')}
-<style>${css.replaceAll('{{ASSETS}}', '/assets/')}</style></head>
+<link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml">${fonts('ru')}
+<style>${css.replaceAll('{{ASSETS}}', `${base}assets/`)}</style></head>
 <body><main class="nf">${logoMark({ id: 'nf' })}${nf(he, 'he')}${nf(ru, 'ru')}</main></body></html>
 `);
 
@@ -169,7 +170,7 @@ write('_headers', `/*
 /assets/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 `);
-write('.htaccess', `ErrorDocument 404 /404.html
+write('.htaccess', `ErrorDocument 404 ${base}404.html
 AddDefaultCharset utf-8
 AddType application/manifest+json .webmanifest
 AddType text/vcard .vcf

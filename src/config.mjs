@@ -1,7 +1,8 @@
 // פרטי העסק. אחרי כל שינוי מריצים:  node build.mjs
 export default {
-  // להחליף בדומיין האמיתי לפני העלאה לאוויר (משפיע על SEO, sitemap ותמונת השיתוף)
-  domain: 'https://www.example.com',
+  // כתובת האתר (בלי לוכסן בסוף). משפיעה על SEO, sitemap ותמונת השיתוף.
+  // כשיהיה דומיין משלו, מחליפים כאן.
+  domain: 'https://nn-sites.github.io/oren-taxi',
 
   brandLatin: 'OREN TAXI',
   phoneDisplay: '050-533-9898',
