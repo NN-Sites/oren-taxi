@@ -1,5 +1,15 @@
 import cfg from './config.mjs';
 import { logoMark, sprite, icon, scene, areaMap } from './graphics.mjs';
+import landingContent, { labels } from './landing.mjs';
+
+// עמודי נחיתה: נתב״ג (מקובצי התוכן) ועמודי השירות
+export const LANDING = ['airport', 'airport-pickup', 'intercity', 'events', 'medical', 'regular-rides', 'parcels'];
+// העמוד של כל כרטיס שירות בדף הבית, לפי הסדר
+const CARD_PAGES = ['airport', 'intercity', 'events', 'medical', 'regular-rides', 'parcels'];
+export const isLanding = (page) => LANDING.includes(page);
+export const landingData = (t, page) => (page === 'airport' ? t.airport : landingContent[t.lang][page]);
+const landingLink = (c, page, cls = '') =>
+  `<a${cls ? ` class="${cls}"` : ''} href="${c.link(pagePath(c.lang, page))}"${c.page === page ? ' aria-current="page"' : ''}>${landingData(c.t, page).nav}</a>`;
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const waUrl = (msg) => `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(msg)}`;
@@ -27,7 +37,7 @@ ${logoMark({ id, size: 48 })}<span class="brand-text"><span class="brand-name">O
 function langSwitch(c) {
   const item = (l, short, full) =>
     `<a href="${c.link(pagePath(l, c.page))}" lang="${l}" hreflang="${l}" aria-label="${short} – ${full}"${c.lang === l ? ' aria-current="true"' : ''}>${short}</a>`;
-  return `<div class="lang" role="group" aria-label="${c.t.ui.langLabel}">${item('he', 'עב', 'עברית')}${item('ru', 'RU', 'Русский')}</div>`;
+  return `<div class="lang" role="group" aria-label="${c.t.ui.langLabel}">${item('he', 'עב', 'עברית')}${item('ru', 'RU', 'Русский')}${item('en', 'EN', 'English')}</div>`;
 }
 
 function header(c) {
@@ -50,7 +60,8 @@ function footer(c) {
   return `<footer class="foot sec theme-dark"><div class="wrap">
 <div class="foot-grid">
 <div>${brand(c, 'lg-foot')}<p>${t.footer.about}</p></div>
-<div><h2>${t.footer.links}</h2><ul>${t.nav.map(([id, l]) => `<li><a href="${home}#${id}">${l}</a></li>`).join('')}<li><a href="${c.link(pagePath(c.lang, 'airport'))}">${t.airport.nav}</a></li></ul></div>
+<div><h2>${t.footer.links}</h2><ul>${t.nav.map(([id, l]) => `<li><a href="${home}#${id}">${l}</a></li>`).join('')}</ul></div>
+<div><h2>${labels[c.lang].footer}</h2><ul>${LANDING.map((p) => `<li>${landingLink(c, p)}</li>`).join('')}</ul></div>
 <div><h2>${t.footer.contact}</h2><ul>
 <li><a href="tel:${cfg.phoneIntl}">${icon('phone')}<bdi dir="ltr">${cfg.phoneDisplay}</bdi></a></li>
 <li><a href="${esc(waUrl(t.ui.waHello))}" ${ext(t)}>${icon('wa')}${t.ui.wa}${newTab(t)}</a></li>
@@ -116,7 +127,8 @@ function services(c) {
     const cls = i === 0 ? ' featured' : '';
     return `<li class="card${cls}" data-reveal style="--i:${i % 3}">
 ${i === 0 ? icon('plane', 'deco') : ''}<span class="badge">${icon(it.icon)}</span><h3>${it.title}</h3><p>${it.text}</p>
-<a class="more" href="${esc(waUrl(it.msg))}" ${ext(t)}><span>${s.order}<span class="sr">: ${it.title}</span></span>${icon('arrow', 'flip')}${newTab(t)}</a></li>`;
+<a class="more" href="${esc(waUrl(it.msg))}" ${ext(t)}><span>${s.order}<span class="sr">: ${it.title}</span></span>${icon('arrow', 'flip')}${newTab(t)}</a>
+<a class="details" href="${c.link(pagePath(c.lang, CARD_PAGES[i]))}">${labels[c.lang].details}<span class="sr">: ${it.title}</span></a></li>`;
   });
   // 6 כרטיסים: הראשון והאחרון ברוחב כפול כדי למלא את הרשת
   cards[cards.length - 1] = cards[cards.length - 1].replace('class="card"', 'class="card wide"');
@@ -140,7 +152,7 @@ ${head(a.kicker, a.title, a.sub, 'h-area')}
 </div></section>`;
 }
 
-function booking(c, { to = '', theme = 'theme-yellow' } = {}) {
+function booking(c, { from = '', to = '', theme = 'theme-yellow' } = {}) {
   const { t } = c;
   const b = t.booking;
   const req = `<span class="req" aria-hidden="true">*</span><span class="sr"> (${b.required})</span>`;
@@ -156,7 +168,7 @@ ${head(b.kicker, b.title, b.sub, 'h-booking')}
 <div class="quick"><span>${b.chips}</span><button class="chip" type="button" data-fill="to">${icon('plane')}${b.chipTo}</button><button class="chip" type="button" data-fill="from">${icon('home')}${b.chipFrom}</button></div>
 <input type="hidden" name="text" value="${esc(t.ui.waHello)}">
 <div class="fields">
-${text('from', b.from, b.fromPh, 'autocomplete="street-address"', '', true, b.errFrom)}
+${text('from', b.from, b.fromPh, `autocomplete="${from ? 'off' : 'street-address'}" value="${esc(from)}"`, '', true, b.errFrom)}
 ${text('to', b.to, b.toPh, `autocomplete="off" value="${esc(to)}"`, '', true, b.errTo)}
 <div class="field q"><label for="f-date">${b.date}</label><input id="f-date" name="date" type="date"></div>
 <div class="field q"><label for="f-time">${b.time}</label><input id="f-time" name="time" type="time"></div>
@@ -223,27 +235,32 @@ function cta(c, msg) {
 export const bodies = {
   home: (c) => [hero(c), ticker(c), services(c), area(c), booking(c), how(c), why(c), faq(c, c.t.faq), cta(c, c.t.ui.waHello)].join('\n'),
 
-  airport: (c) => {
-    const { t } = c;
-    const a = t.airport;
-    const top = `<section class="sec theme-dark hero page-hero" id="top" aria-labelledby="h1"><div class="wrap">
+  ...Object.fromEntries(LANDING.map((page) => [page, landing])),
+
+  accessibility: (c) => doc(c, c.t.pages.accessibility),
+  privacy: (c) => doc(c, c.t.pages.privacy),
+};
+
+function landing(c) {
+  const { t, page } = c;
+  const a = landingData(t, page);
+  const top = `<section class="sec theme-dark hero page-hero" id="top" aria-labelledby="h1"><div class="wrap">
 <nav aria-label="breadcrumb"><ol class="crumbs"><li><a href="${c.link(pagePath(c.lang, 'home'))}">${t.ui.home}</a></li><li aria-current="page">${a.nav}</li></ol></nav>
 <p class="pill"><span class="dot"></span><bdi>${a.kicker}</bdi></p>
 <h1 id="h1"><span>${a.h1a} </span><span class="hl">${a.h1b}</span></h1>
 <p class="lead">${a.lead}</p>
 <div class="btns">${waButton(t, a.msg)}${callButton(t)}</div></div>
 ${scene(t.hero.sceneAlt)}</section>`;
-    const lists = `<section class="sec theme-light" aria-labelledby="h-send"><div class="wrap">
-<h2 class="sr" id="h-send">${t.faq.items.length ? a.faqTitle : a.nav}</h2>
+  const lists = `<section class="sec theme-light" aria-labelledby="h-send"><div class="wrap">
+<h2 class="sr" id="h-send">${a.h1a} ${a.h1b}</h2>
 <div class="checklists">${a.blocks.map((b, i) => `<div class="card" data-reveal style="--i:${i}"><span class="badge">${icon(b.icon)}</span><h3>${b.title}</h3><ul>${b.items.map((x) => `<li>${icon('check')}${x}</li>`).join('')}</ul></div>`).join('')}</div>
 <div class="tip" data-reveal><h3>${a.tipTitle}</h3><p>${a.tip}</p></div>
-</div></section>`.replace(`<h2 class="sr" id="h-send">${a.faqTitle}</h2>`, `<h2 class="sr" id="h-send">${a.title.split('|')[0].trim()}</h2>`);
-    return [top, lists, booking(c, { to: t.booking.airportValue }), faq(c, { kicker: t.faq.kicker, title: a.faqTitle, items: a.faq }), cta(c, a.msg)].join('\n');
-  },
-
-  accessibility: (c) => doc(c, c.t.pages.accessibility),
-  privacy: (c) => doc(c, c.t.pages.privacy),
-};
+<nav class="related" aria-labelledby="h-related" data-reveal><h2 id="h-related">${labels[c.lang].related}</h2>
+<ul class="chips">${LANDING.filter((p) => p !== page).map((p) => `<li>${landingLink(c, p)}</li>`).join('')}</ul></nav>
+</div></section>`;
+  const prefill = page === 'airport' ? { to: t.booking.airportValue } : page === 'airport-pickup' ? { from: t.booking.airportValue } : {};
+  return [top, lists, booking(c, prefill), faq(c, { kicker: t.faq.kicker, title: a.faqTitle, items: a.faq }), cta(c, a.msg)].join('\n');
+}
 
 function doc(c, p) {
   return `<section class="sec theme-light doc" id="top" aria-labelledby="h1"><div class="wrap"><article>
@@ -274,12 +291,15 @@ export function jsonLd(c, meta) {
     ...cfg.areas[lang].map((name) => ({ '@type': 'City', name })),
     { '@type': 'Airport', name: t.booking.airportValue, iataCode: 'TLV' },
   ];
+  const land = isLanding(page) ? landingData(t, page) : null;
+  const person = absUrl('#oren');
   const graph = [
+    { '@type': 'Person', '@id': person, name: t.name, jobTitle: { he: 'נהג מונית', ru: 'Водитель такси', en: 'Taxi driver' }[lang], worksFor: { '@id': biz }, knowsLanguage: ['he', 'ru', 'en'] },
     {
       '@type': 'LocalBusiness',
       '@id': biz,
       name: cfg.brandLatin,
-      alternateName: ['מוניות אורן מולדבסקי', 'Такси Орен Молдавский'],
+      alternateName: ['מוניות אורן מולדבסקי', 'Такси Орен Молдавский', 'Oren Moldavsky Taxi'],
       description: t.seo.description,
       url: absUrl(''),
       telephone: cfg.phoneIntl,
@@ -287,38 +307,43 @@ export function jsonLd(c, meta) {
       logo: absUrl('assets/icon-512.png'),
       address: { '@type': 'PostalAddress', addressLocality: cfg.city[lang], addressCountry: 'IL' },
       areaServed,
-      founder: { '@type': 'Person', name: t.name },
-      knowsLanguage: ['he', 'ru'],
-      contactPoint: { '@type': 'ContactPoint', telephone: cfg.phoneIntl, contactType: 'reservations', availableLanguage: ['Hebrew', 'Russian'] },
+      founder: { '@id': person },
+      slogan: `${t.hero.h1a} ${t.hero.h1b}`,
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog', name: labels[lang].footer,
+        itemListElement: LANDING.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: landingData(t, p).nav, url: absUrl(pagePath(lang, p)) } })),
+      },
+      knowsLanguage: ['he', 'ru', 'en'],
+      contactPoint: { '@type': 'ContactPoint', telephone: cfg.phoneIntl, contactType: 'reservations', availableLanguage: ['Hebrew', 'Russian', 'English'] },
       ...(cfg.profiles.length ? { sameAs: cfg.profiles } : {}),
     },
-    { '@type': 'WebSite', '@id': absUrl('#website'), url: absUrl(''), name: cfg.brandLatin, inLanguage: ['he-IL', 'ru-IL'], publisher: { '@id': biz } },
+    { '@type': 'WebSite', '@id': absUrl('#website'), url: absUrl(''), name: cfg.brandLatin, inLanguage: ['he-IL', 'ru-IL', 'en-IL'], publisher: { '@id': biz } },
     {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: meta.title, description: meta.description,
       inLanguage: `${lang}-IL`, isPartOf: { '@id': absUrl('#website') }, about: { '@id': biz }, dateModified: cfg.updated,
+      primaryImageOfPage: { '@type': 'ImageObject', url: absUrl(`assets/og-${lang}.png`), width: 1200, height: 630 },
     },
   ];
-  if (page === 'home' || page === 'airport') {
+  if (page === 'home' || land) {
     graph.push({
       '@type': 'TaxiService',
       '@id': `${url}#service`,
-      name: page === 'airport' ? `${t.airport.h1a} ${t.airport.h1b}` : `${t.hero.h1a} ${t.hero.h1b}`,
+      name: land ? `${land.h1a} ${land.h1b}` : `${t.hero.h1a} ${t.hero.h1b}`,
+      serviceType: land ? land.nav : 'Taxi',
+      description: land ? land.description : t.seo.description,
+      url,
       provider: { '@id': biz },
       areaServed,
       availableChannel: { '@type': 'ServiceChannel', serviceUrl: `https://wa.me/${cfg.whatsapp}`, servicePhone: { '@type': 'ContactPoint', telephone: cfg.phoneIntl } },
-      hasOfferCatalog: {
-        '@type': 'OfferCatalog', name: t.services.kicker,
-        itemListElement: t.services.items.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.text } })),
-      },
     });
-    const items = page === 'home' ? t.faq.items : t.airport.faq;
+    const items = land ? land.faq : t.faq.items;
     graph.push({
       '@type': 'FAQPage', '@id': `${url}#faqpage`, inLanguage: `${lang}-IL`,
       mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
     });
   }
   if (page !== 'home') {
-    const label = page === 'airport' ? t.airport.nav : t.pages[page].title;
+    const label = land ? land.nav : t.pages[page].title;
     graph.push({
       '@type': 'BreadcrumbList',
       itemListElement: [

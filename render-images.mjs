@@ -8,6 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import cfg from './src/config.mjs';
 import he from './src/content.he.mjs';
 import ru from './src/content.ru.mjs';
+import en from './src/content.en.mjs';
 import { logoMark, taxi, skyline, Y, K } from './src/graphics.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
@@ -49,7 +50,7 @@ const lockup = (t, color, accent) => `<div style="display:flex;align-items:cente
 ${logoMark({ id: 'l', size: 360 })}
 <div><div style="font-weight:900;font-size:150px;line-height:1;white-space:nowrap;color:${color}">OREN <span style="color:${accent}">TAXI</span></div>
 <div dir="${t.dir}" style="font-family:Heebo,Roboto,sans-serif;font-weight:700;font-size:${t.lang === 'he' ? 74 : 62}px;text-align:left;direction:ltr;unicode-bidi:plaintext;margin-top:14px;color:${color}">${t.tagline}</div></div></div>`;
-for (const t of [he, ru]) {
+for (const t of [he, ru, en]) {
   shot(`logo/logo-${t.lang}-for-dark-bg.png`, 1600, 520, lockup(t, '#ffffff', Y), { scale: 2 });
   // על רקע בהיר: TAXI בשחור לשמירה על קריאות
   shot(`logo/logo-${t.lang}-for-light-bg.png`, 1600, 520, lockup(t, K, K), { scale: 2 });
@@ -59,7 +60,7 @@ writeFileSync(join(root, 'logo/logo-icon.svg'), logoMark({ id: 'f' }).replace(/ 
 
 /* תמונת שיתוף (וואטסאפ, פייסבוק, גוגל) */
 const city = `data:image/svg+xml,${encodeURIComponent(skyline({ seed: 29, minH: 45, maxH: 140, fill: '#222228', windows: true }))}`;
-for (const t of [he, ru]) {
+for (const t of [he, ru, en]) {
   const rtl = t.dir === 'rtl';
   shot(`src/static/og-${t.lang}.png`, 1200, 630, `<div dir="${t.dir}" style="position:relative;width:1200px;height:630px;overflow:hidden;color:#fff;background:radial-gradient(700px 420px at ${rtl ? '15%' : '85%'} 20%,rgba(255,196,0,.28),transparent 70%),${K}">
 <div style="position:absolute;left:0;right:0;bottom:74px;height:220px;background:url('${city}') repeat-x bottom left"></div>

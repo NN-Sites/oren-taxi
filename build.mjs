@@ -6,8 +6,9 @@ import { fileURLToPath } from 'node:url';
 import cfg from './src/config.mjs';
 import he from './src/content.he.mjs';
 import ru from './src/content.ru.mjs';
+import en from './src/content.en.mjs';
 import { logoMark, skyline } from './src/graphics.mjs';
-import { bodies, layout, jsonLd, esc, absUrl, pagePath } from './src/templates.mjs';
+import { bodies, layout, jsonLd, esc, absUrl, pagePath, LANDING, isLanding, landingData } from './src/templates.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const src = (f) => join(root, 'src', f);
@@ -18,8 +19,8 @@ const write = (f, data) => {
 };
 const hash = (data) => createHash('sha1').update(data).digest('hex').slice(0, 8);
 
-const LANGS = { he, ru };
-const PAGES = ['home', 'airport', 'accessibility', 'privacy'];
+const LANGS = { he, ru, en };
+const PAGES = ['home', ...LANDING, 'accessibility', 'privacy'];
 
 /* ---------- נכסים ---------- */
 const app = readFileSync(src('app.js'), 'utf8');
@@ -73,7 +74,7 @@ function render(lang, page) {
   const c = { t, lang, page, root: prefix, link: (p) => prefix + p || './' };
   const meta =
     page === 'home' ? t.seo
-      : page === 'airport' ? t.airport
+      : isLanding(page) ? landingData(t, page)
         : { title: `${t.pages[page].title} | ${cfg.brandLatin} – ${t.brand}`, description: t.pages[page].description };
   const url = absUrl(path);
   const og = absUrl(`assets/og-${lang}.png`);
@@ -86,10 +87,16 @@ function render(lang, page) {
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(meta.title)}</title>
 <meta name="description" content="${esc(meta.description)}">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="application-name" content="${cfg.brandLatin}">
+<meta name="apple-mobile-web-app-title" content="${cfg.brandLatin}">
+<meta name="author" content="${esc(t.name)}">
+${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ''}
+${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}
 <link rel="canonical" href="${url}">
 <link rel="alternate" hreflang="he-IL" href="${alt('he')}">
 <link rel="alternate" hreflang="ru" href="${alt('ru')}">
+<link rel="alternate" hreflang="en" href="${alt('en')}">
 <link rel="alternate" hreflang="x-default" href="${alt('he')}">
 <meta name="theme-color" content="#0b0b0c">
 <meta name="color-scheme" content="light">
@@ -101,7 +108,7 @@ function render(lang, page) {
 <meta property="og:description" content="${esc(meta.description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${t.locale}">
-<meta property="og:locale:alternate" content="${lang === 'he' ? 'ru_RU' : 'he_IL'}">
+${Object.values(LANGS).filter((x) => x.lang !== lang).map((x) => `<meta property="og:locale:alternate" content="${x.locale}">`).join('\n')}
 <meta property="og:image" content="${og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -140,7 +147,7 @@ write('404.html', `<!doctype html>
 <title>404 | ${cfg.brandLatin}</title><meta name="robots" content="noindex">
 <link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml">${fonts('ru')}
 <style>${css.replaceAll('{{ASSETS}}', `${base}assets/`)}</style></head>
-<body><main class="nf">${logoMark({ id: 'nf' })}${nf(he, 'he')}${nf(ru, 'ru')}</main></body></html>
+<body><main class="nf">${logoMark({ id: 'nf' })}${nf(he, 'he')}${nf(ru, 'ru')}${nf(en, 'en')}</main></body></html>
 `);
 
 /* ---------- קבצי SEO ושרת ---------- */
@@ -149,6 +156,7 @@ const urls = PAGES.flatMap((page) => Object.keys(LANGS).map((lang) => `<url>
 <lastmod>${cfg.updated}</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="${absUrl(pagePath('he', page))}"/>
 <xhtml:link rel="alternate" hreflang="ru" href="${absUrl(pagePath('ru', page))}"/>
+<xhtml:link rel="alternate" hreflang="en" href="${absUrl(pagePath('en', page))}"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="${absUrl(pagePath('he', page))}"/>
 </url>`));
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
@@ -157,6 +165,23 @@ ${urls.join('\n')}
 </urlset>
 `);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${cfg.domain}/sitemap.xml\n`);
+// תקציר העסק למנועי חיפוש מבוססי בינה מלאכותית
+write('llms.txt', [
+  `# ${cfg.brandLatin} (${he.brand})`,
+  '',
+  `> ${en.seo.description}`,
+  '',
+  `- Phone and WhatsApp: ${cfg.phoneIntl}`,
+  `- Service area: ${cfg.areas.en.join(', ')}, and Ben Gurion Airport (TLV)`,
+  '- Languages: Hebrew, Russian, English',
+  '',
+  ...Object.values(LANGS).flatMap((t) => [
+    `## ${t.lang}`,
+    `- [${t.seo.title}](${absUrl(pagePath(t.lang, 'home'))}): ${t.seo.description}`,
+    ...LANDING.map((p) => `- [${landingData(t, p).title}](${absUrl(pagePath(t.lang, p))}): ${landingData(t, p).description}`),
+    '',
+  ]),
+].join('\n'));
 write('site.webmanifest', JSON.stringify({
   name: `${cfg.brandLatin} – ${he.brand}`, short_name: cfg.brandLatin, lang: 'he', dir: 'rtl',
   start_url: './', display: 'standalone', background_color: '#0b0b0c', theme_color: '#0b0b0c',

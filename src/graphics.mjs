@@ -133,9 +133,11 @@ export function skyline({ seed, minH, maxH, fill, windows }) {
 export function areaMap(t, lang) {
   const px = (lon) => Math.round((lon - 34.6) * 1765);
   const py = (lat) => Math.round((32.04 - lat) * 2081);
-  const L = lang === 'he'
-    ? { gan: 'גן יבנה', ged: 'גדרה', reh: 'רחובות', nes: 'נס ציונה', ash: 'אשדוד', sea: 'הים התיכון' }
-    : { gan: 'Ган-Явне', ged: 'Гедера', reh: 'Реховот', nes: 'Нес-Циона', ash: 'Ашдод', sea: 'Средиземное море' };
+  const L = {
+    he: { gan: 'גן יבנה', ged: 'גדרה', reh: 'רחובות', nes: 'נס ציונה', ash: 'אשדוד', sea: 'הים התיכון' },
+    ru: { gan: 'Ган-Явне', ged: 'Гедера', reh: 'Реховот', nes: 'Нес-Циона', ash: 'Ашдод', sea: 'Средиземное море' },
+    en: { gan: 'Gan Yavne', ged: 'Gedera', reh: 'Rehovot', nes: 'Ness Ziona', ash: 'Ashdod', sea: 'Mediterranean Sea' },
+  }[lang];
   const places = [
     [34.708, 31.787, L.gan, 0, 26], [34.778, 31.813, L.ged, 0, 26], [34.811, 31.894, L.reh, 48, 6],
     [34.799, 31.929, L.nes, 62, 4], [34.655, 31.802, L.ash, 4, 28], [34.718, 31.82, '', 0, 0], [34.693, 31.822, '', 0, 0],

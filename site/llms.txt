@@ -1,0 +1,37 @@
+# OREN TAXI (מוניות אורן מולדבסקי)
+
+> OREN TAXI: a taxi in Yavne and the surrounding area, and to Ben Gurion Airport (TLV). Book directly with the driver, Oren Moldavsky, by phone or WhatsApp.
+
+- Phone and WhatsApp: +972505339898
+- Service area: Yavne, Gan Yavne, Kvutzat Yavne, Bnei Darom, Gedera, Rehovot, Ness Ziona, Ashdod, and Ben Gurion Airport (TLV)
+- Languages: Hebrew, Russian, English
+
+## he
+- [מונית ביבנה ולנתב״ג | OREN TAXI אורן מולדבסקי 050-533-9898](https://nn-sites.github.io/oren-taxi/): מוניות אורן מולדבסקי – מונית ביבנה והסביבה ולנתב״ג. הזמנה ישירה מהנהג בטלפון או בוואטסאפ: נסיעות לשדה התעופה, בין־עירוני, אירועים ונסיעות קבועות.
+- [מונית מיבנה לנתב״ג | הזמנה מראש 050-533-9898 · OREN TAXI](https://nn-sites.github.io/oren-taxi/airport/): מונית מיבנה והסביבה לנתב״ג ומנתב״ג הביתה. תיאום ישיר עם הנהג אורן מולדבסקי בטלפון או בוואטסאפ. כל מה שצריך לשלוח לפני הטיסה.
+- [מונית מנתב״ג ליבנה | איסוף מהשדה · OREN TAXI](https://nn-sites.github.io/oren-taxi/airport-pickup/): נוחתים בנתב״ג? מתאמים מראש איסוף ליבנה ולסביבה ישירות מול הנהג אורן מולדבסקי, בטלפון או בוואטסאפ. מה לשלוח ואיך נפגשים.
+- [מונית בין־עירונית מיבנה | OREN TAXI 050-533-9898](https://nn-sites.github.io/oren-taxi/intercity/): נסיעה במונית מיבנה והסביבה לעיר אחרת, מדלת לדלת. שולחים מוצא, יעד ושעה לנהג אורן מולדבסקי ומתאמים מראש.
+- [מונית לאירועים ביבנה והסביבה | OREN TAXI](https://nn-sites.github.io/oren-taxi/events/): מונית לחתונה, למסיבה, למסעדה או לערב בחוץ מיבנה והסביבה. מתאמים הלוך וחזור מראש עם הנהג אורן מולדבסקי.
+- [מונית לבית חולים ולתור רפואי מיבנה | OREN TAXI](https://nn-sites.github.io/oren-taxi/medical/): הסעה במונית מיבנה והסביבה לבית חולים, מרפאה או מכון בדיקות. תיאום ישיר מראש עם הנהג אורן מולדבסקי, גם לחזור.
+- [נסיעות קבועות במונית ביבנה והסביבה | OREN TAXI](https://nn-sites.github.io/oren-taxi/regular-rides/): נסיעות קבועות לעבודה, ללימודים או לטיפולים מיבנה והסביבה. מתאמים ימים ושעות ישירות עם הנהג אורן מולדבסקי.
+- [משלוח במונית מיבנה: מסמכים וחבילות | OREN TAXI](https://nn-sites.github.io/oren-taxi/parcels/): שליחת מסמך, מפתח או חבילה במונית מיבנה והסביבה. מתאמים איסוף ומסירה ישירות עם הנהג אורן מולדבסקי.
+
+## ru
+- [Такси в Явне и в Бен-Гурион | OREN TAXI 050-533-9898](https://nn-sites.github.io/oren-taxi/ru/): OREN TAXI — такси в Явне, окрестностях и в аэропорт Бен-Гурион. Заказ напрямую у водителя Орена Молдавского по телефону или в WhatsApp.
+- [Такси из Явне в Бен-Гурион | OREN TAXI 050-533-9898](https://nn-sites.github.io/oren-taxi/ru/airport/): Такси из Явне и окрестностей в аэропорт Бен-Гурион и обратно. Заказ напрямую у водителя по телефону или в WhatsApp. Что прислать перед рейсом.
+- [Такси из Бен-Гуриона в Явне | OREN TAXI](https://nn-sites.github.io/oren-taxi/ru/airport-pickup/): Прилетаете в Бен-Гурион? Договоритесь заранее о поездке в Явне и окрестности напрямую с водителем Ореном Молдавским: что прислать и где встретиться.
+- [Междугороднее такси из Явне | OREN TAXI](https://nn-sites.github.io/oren-taxi/ru/intercity/): Поездка на такси из Явне и окрестностей в другой город от двери до двери. Пришлите маршрут и время водителю Орену Молдавскому и договоритесь заранее.
+- [Такси на мероприятия в Явне | OREN TAXI](https://nn-sites.github.io/oren-taxi/ru/events/): Такси на свадьбу, праздник, в ресторан или на вечер в городе из Явне и окрестностей. Согласуйте дорогу туда и обратно с водителем заранее.
+- [Такси в больницу из Явне | OREN TAXI](https://nn-sites.github.io/oren-taxi/ru/medical/): Поездка на такси из Явне и окрестностей в больницу, поликлинику или на обследование. Договоритесь заранее с водителем Ореном, в том числе об обратной дороге.
+- [Регулярные поездки на такси в Явне | OREN TAXI](https://nn-sites.github.io/oren-taxi/ru/regular-rides/): Постоянные поездки на работу, учёбу или процедуры из Явне и окрестностей. Дни и часы согласуются напрямую с водителем Ореном Молдавским.
+- [Доставка посылок на такси из Явне | OREN TAXI](https://nn-sites.github.io/oren-taxi/ru/parcels/): Передать документы, ключи или посылку на такси из Явне и окрестностей. Забор и вручение согласуются напрямую с водителем Ореном Молдавским.
+
+## en
+- [Yavne Taxi to Ben Gurion Airport | OREN TAXI 050-533-9898](https://nn-sites.github.io/oren-taxi/en/): OREN TAXI: a taxi in Yavne and the surrounding area, and to Ben Gurion Airport (TLV). Book directly with the driver, Oren Moldavsky, by phone or WhatsApp.
+- [Taxi from Yavne to Ben Gurion Airport (TLV) | OREN TAXI](https://nn-sites.github.io/oren-taxi/en/airport/): Taxi from Yavne and nearby to Ben Gurion Airport and back home. Book directly with the driver by phone or WhatsApp. What to send before your flight.
+- [Taxi from Ben Gurion Airport to Yavne | OREN TAXI](https://nn-sites.github.io/oren-taxi/en/airport-pickup/): Landing at Ben Gurion? Arrange a ride to Yavne and nearby directly with driver Oren Moldavsky by phone or WhatsApp. What to send and where to meet.
+- [Intercity Taxi from Yavne | OREN TAXI 050-533-9898](https://nn-sites.github.io/oren-taxi/en/intercity/): A door-to-door taxi ride from Yavne and nearby to another city. Send your route and time to driver Oren Moldavsky and book ahead.
+- [Taxi for Events in Yavne and Nearby | OREN TAXI](https://nn-sites.github.io/oren-taxi/en/events/): A taxi to a wedding, party, restaurant or night out from Yavne and nearby. Arrange both directions in advance with driver Oren Moldavsky.
+- [Taxi to Hospital and Appointments from Yavne | OREN TAXI](https://nn-sites.github.io/oren-taxi/en/medical/): A taxi from Yavne and nearby to a hospital, clinic or test center. Arrange it ahead with driver Oren Moldavsky, including the way back.
+- [Regular Taxi Rides in Yavne and Nearby | OREN TAXI](https://nn-sites.github.io/oren-taxi/en/regular-rides/): Recurring taxi rides to work, studies or treatments from Yavne and nearby. Agree on days and times directly with driver Oren Moldavsky.
+- [Parcel Delivery by Taxi from Yavne | OREN TAXI](https://nn-sites.github.io/oren-taxi/en/parcels/): Send documents, keys or a parcel by taxi from Yavne and nearby. Arrange pickup and handover directly with driver Oren Moldavsky.

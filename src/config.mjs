@@ -15,11 +15,16 @@ export default {
   areas: {
     he: ['יבנה', 'גן יבנה', 'קבוצת יבנה', 'בני דרום', 'גדרה', 'רחובות', 'נס ציונה', 'אשדוד'],
     ru: ['Явне', 'Ган-Явне', 'Квуцат-Явне', 'Бней-Даром', 'Гедера', 'Реховот', 'Нес-Циона', 'Ашдод'],
+    en: ['Yavne', 'Gan Yavne', 'Kvutzat Yavne', 'Bnei Darom', 'Gedera', 'Rehovot', 'Ness Ziona', 'Ashdod'],
   },
 
   // פרופילים חיצוניים (Google Business, פייסבוק, אינסטגרם). משפר SEO מקומי.
   profiles: [],
 
-  // תאריך עדכון הצהרת הנגישות
-  updated: '2026-11-29',
+  // קודי אימות מ-Google Search Console ומ-Bing Webmaster Tools (רק הערך של content)
+  googleVerification: '',
+  bingVerification: '',
+
+  // תאריך העדכון האחרון (מופיע בהצהרת הנגישות וב-sitemap)
+  updated: '2026-11-30',
 };

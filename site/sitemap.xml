@@ -2,58 +2,242 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/"/>
 </url>
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/ru/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/"/>
 </url>
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/airport/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/airport/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/airport/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/airport/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/airport/"/>
 </url>
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/ru/airport/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/airport/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/airport/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/airport/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/airport/"/>
 </url>
 <url>
+<loc>https://nn-sites.github.io/oren-taxi/en/airport/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/airport/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/airport/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/airport/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/airport/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/airport-pickup/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/airport-pickup/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/ru/airport-pickup/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/airport-pickup/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/airport-pickup/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/airport-pickup/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/airport-pickup/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/intercity/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/intercity/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/intercity/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/intercity/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/intercity/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/ru/intercity/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/intercity/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/intercity/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/intercity/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/intercity/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/intercity/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/intercity/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/intercity/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/intercity/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/intercity/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/events/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/events/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/events/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/events/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/events/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/ru/events/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/events/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/events/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/events/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/events/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/events/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/events/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/events/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/events/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/events/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/medical/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/medical/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/medical/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/medical/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/medical/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/ru/medical/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/medical/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/medical/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/medical/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/medical/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/medical/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/medical/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/medical/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/medical/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/medical/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/regular-rides/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/regular-rides/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/ru/regular-rides/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/regular-rides/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/regular-rides/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/regular-rides/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/regular-rides/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/parcels/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/parcels/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/parcels/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/parcels/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/parcels/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/ru/parcels/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/parcels/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/parcels/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/parcels/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/parcels/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/parcels/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/parcels/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/parcels/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/parcels/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/parcels/"/>
+</url>
+<url>
 <loc>https://nn-sites.github.io/oren-taxi/accessibility/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/accessibility/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/accessibility/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/accessibility/"/>
 </url>
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/ru/accessibility/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/accessibility/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/accessibility/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/accessibility/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/accessibility/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/accessibility/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/accessibility/"/>
 </url>
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/privacy/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/privacy/"/>
 </url>
 <url>
 <loc>https://nn-sites.github.io/oren-taxi/ru/privacy/</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/privacy/"/>
+</url>
+<url>
+<loc>https://nn-sites.github.io/oren-taxi/en/privacy/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="he-IL" href="https://nn-sites.github.io/oren-taxi/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://nn-sites.github.io/oren-taxi/ru/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nn-sites.github.io/oren-taxi/en/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nn-sites.github.io/oren-taxi/privacy/"/>
 </url>
 </urlset>
